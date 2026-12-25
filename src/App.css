@@ -1,0 +1,151 @@
+/* กำหนดชุดสีสำหรับ Light Mode (ค่าเริ่มต้น) */
+.app-wrapper.light {
+  --bg-page: #f0f9ff;
+  --bg-card: #ffffff;
+  --bg-result: #e0f2fe;
+  --bg-input: #ffffff;
+  --text-main: #0f172a;
+  --text-sub: #475569;
+  --text-accent: #0284c7;
+  --border-color: #cbd5e1;
+  --btn-bg: #0284c7;
+  --btn-hover: #0369a1;
+  --toggle-bg: #e2e8f0;
+  --toggle-text: #1e293b;
+}
+
+/* กำหนดชุดสีสำหรับ Dark Mode */
+.app-wrapper.dark {
+  --bg-page: #0f172a;
+  --bg-card: #1e293b;
+  --bg-result: #0c4a6e;
+  --bg-input: #334155;
+  --text-main: #f8fafc;
+  --text-sub: #cbd5e1;
+  --text-accent: #38bdf8;
+  --border-color: #475569;
+  --btn-bg: #0ea5e9;
+  --btn-hover: #0284c7;
+  --toggle-bg: #334155;
+  --toggle-text: #f8fafc;
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.calculator-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.formula-badge {
+  font-size: 12px;
+  color: var(--text-sub);
+}
+
+.theme-toggle-btn {
+  padding: 6px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background-color: var(--toggle-bg);
+  color: var(--toggle-text);
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.theme-toggle-btn:hover {
+  opacity: 0.85;
+}
+
+.title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.result-box {
+  background-color: var(--bg-result);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.result-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--text-accent);
+}
+
+.calc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-label {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--text-sub);
+}
+
+.weight-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--bg-input);
+  color: var(--text-main);
+  font-size: 16px;
+}
+
+.weight-input:focus {
+  outline: 2px solid var(--text-accent);
+  border-color: transparent;
+}
+
+.error-text {
+  color: #ef4444;
+  font-size: 14px;
+}
+
+.calc-btn {
+  margin-top: 6px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--btn-bg);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.calc-btn:hover {
+  background-color: var(--btn-hover);
+}
